@@ -27,10 +27,10 @@
     "@babel/helper-string-parser" "^7.29.14"
     "@babel/helper-validator-identifier" "^7.29.7"
 
-"@fontsource/noto-sans@6.0.0":
-  version "6.0.0"
-  resolved "https://registry.yarnpkg.com/@fontsource/noto-sans/-/noto-sans-6.0.0.tgz#470605fdcde5588bcfda76f55c891afee2a324b2"
-  integrity sha512-GQIUNMLKGxMXnGtRVtYgpuaE7rkDj4YhrEQUqUgmZT4k5lMZ/r3O6IxaXJ4YXkFDtTbbEiOoGw4ajhDAYlA0CQ==
+"@fontsource/noto-sans@6.0.1":
+  version "6.0.1"
+  resolved "https://registry.yarnpkg.com/@fontsource/noto-sans/-/noto-sans-6.0.1.tgz#321d422677f442575b12c02ee3dc8351e490c3a0"
+  integrity sha512-MuMud34YR/x0j3q3Dq33wpXWpaVkulRICl+RhvGflNs+y8s9+g84YOndv9Tigjwm9LhbqEbjGeJB2d6Ky8++uQ==
 
 "@jridgewell/sourcemap-codec@^1.5.5":
   version "1.5.5"
